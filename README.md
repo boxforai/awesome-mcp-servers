@@ -282,6 +282,7 @@ See [Helpful Tools & Utilities](#helpful-tools-&-utilities) section for tools to
 
 > Cloud platform service integration. Enables management and interaction with cloud infrastructure and services.
 
+- <img src="https://raw.githubusercontent.com/boxforai/boxfor/main/assets/logo-400.png" height="14"/> [boxfor.ai](https://github.com/boxforai/boxfor) - Zero-signup Remote & stdio MCP server (`https://boxfor.ai/mcp?guest=1` / `uvx boxfor mcp`) to provision isolated Ubuntu 24.04 Linux boxes with persistent disk and deploy Python, Node.js, SQLite, Docker, or GitHub apps to live `https://<slug>.boxfor.ai` and `wss://` URLs (free 72h non-sleeping preview).
 - <img src="https://cdn.simpleicons.org/cloudflare/F38020" height="14"/> [Cloudflare](https://github.com/cloudflare/mcp-server-cloudflare)<sup><sup>⭐</sup></sup> - Integration with Cloudflare services including Workers, KV, R2, and D1
 - <img src="https://cdn.simpleicons.org/kubernetes/326CE5" height="14"/> [Kubernetes](https://github.com/strowk/mcp-k8s-go)<sup><sup>1</sup></sup> - Kubernetes cluster operations through MCP
 - <img src="https://cdn.simpleicons.org/kubernetes/326CE5" height="14"/> [Kubernetes](https://github.com/weibaohui/k8m)<sup><sup>2</sup></sup> - Kubernetes  multi-cluster  management and operations, featuring a management ui, logging, and nearly 50 built-in tools covering common DevOps and development scenarios. Supports both standard and CRD resources.
